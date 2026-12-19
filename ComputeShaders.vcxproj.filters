@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="C++">
+      <UniqueIdentifier>{FE281349-25FA-47C5-8CF4-CF8B2E7364E7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="HLSL">
+      <UniqueIdentifier>{265018AB-1681-4424-835B-B77815137A90}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="src\Main.cpp"><Filter>C++</Filter></ClCompile>
+    <ClCompile Include="src\Renderer.cpp"><Filter>C++</Filter></ClCompile>
+    <ClCompile Include="src\Capture.cpp"><Filter>C++</Filter></ClCompile>
+    <ClInclude Include="src\Renderer.h"><Filter>C++</Filter></ClInclude>
+    <ClInclude Include="src\DxUtil.h"><Filter>C++</Filter></ClInclude>
+    <ClInclude Include="src\Capture.h"><Filter>C++</Filter></ClInclude>
+    <None Include="shaders\Common.hlsli"><Filter>HLSL</Filter></None>
+    <FxCompile Include="shaders\GalaxyCS.hlsl"><Filter>HLSL</Filter></FxCompile>
+    <FxCompile Include="shaders\ParticleVS.hlsl"><Filter>HLSL</Filter></FxCompile>
+    <FxCompile Include="shaders\ParticlePS.hlsl"><Filter>HLSL</Filter></FxCompile>
+    <FxCompile Include="shaders\FullscreenVS.hlsl"><Filter>HLSL</Filter></FxCompile>
+    <FxCompile Include="shaders\CompositePS.hlsl"><Filter>HLSL</Filter></FxCompile>
+    <None Include="README.md" />
+    <None Include="tests\Test-Render.ps1" />
+  </ItemGroup>
+</Project>
